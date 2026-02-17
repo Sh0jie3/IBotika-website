@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --Colors-Neutrals-Neutral-200: #FBFBFE;
+  --Colors-Neutrals-Neutral-300: #F1F2F9;
+  --Colors-Neutrals-Neutral-600: #6F6C8F;
+}
+
+.bg-Colors-Neutrals-Neutral-200 {
+  background-color: var(--Colors-Neutrals-Neutral-200);
+}
+
+.border-Colors-Neutrals-Neutral-300 {
+  border-color: var(--Colors-Neutrals-Neutral-300);
+}
+
+.outline-Colors-Neutrals-Neutral-600 {
+  outline-color: var(--Colors-Neutrals-Neutral-600);
+}

@@ -1,0 +1,510 @@
+---
+import MainLayout from "../layout/MainLayout.astro";
+import "../styles/global.css";
+import FAQAccordion from "../components/FAQAccordion.jsx";
+import StarRating from "../components/star.jsx";
+---
+
+<MainLayout title="IBotika">
+  <div
+    class="flex h-[70px] w-full items-center justify-between rounded-[10px] p-5 mt-[30px] px-[80px] mr-[80px]"
+  >
+    <!-- Logo -->
+    <div class="relative h-6 w-[90px] overflow-hidden">
+      <img
+        class="absolute left-0 top-0 h-6 w-[90px]"
+        src="/src/assets/245bb9b7ce4f98c29abc8ad1b13b1a03a146e577.png"
+        alt="Logo"
+      />
+    </div>
+
+    <!-- Navigation & Button -->
+    <div class="flex items-center gap-[52px]">
+      <!-- Navigation Links -->
+      <div class="flex items-start gap-[38px]">
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="font-Work_sans text-[18px] font-normal leading-[27.90px] tracking-[0.27px] text-[#011632] active:font-bold"
+        >
+          Home
+        </a>
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="font-Work_sans text-[18px] font-normal leading-[27.90px] tracking-[0.27px] text-[#011632] active:font-bold"
+        >
+          Services
+        </a>
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="font-Work_sans text-[18px] font-normal leading-[27.90px] tracking-[0.27px] text-[#011632] active:font-bold"
+        >
+          About
+        </a>
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="font-Work_sans text-[18px] font-normal leading-[27.90px] tracking-[0.27px] text-[#011632] active:font-bold"
+        >
+          Pricing
+        </a>
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="font-Work_sans text-[18px] font-normal leading-[27.90px] tracking-[0.27px] text-[#011632] active:font-bold"
+        >
+          Contact
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="inline-flex w-full flex-col items-center gap-6 mt-[80px]">
+    <div class="flex w-[1064px] flex-col items-center gap-[42px]">
+      <div class="flex w-full flex-col items-center gap-[42px]">
+        <div class="flex w-full flex-col items-center gap-[18px]">
+          <!-- Main Headline -->
+          <div
+            class="w-full text-center font-Work_Sans text-[58px] leading-[78px] tracking-[0.51px]"
+          >
+            <span class="text-[#2F3747]"
+              >Transform your dental practice from
+            </span>
+            <span class="text-[#F96080]">daily chaos</span>
+            <span class="text-[#2F3747]"> to </span>
+            <span class="text-[#4DA6D4]">effortless management</span>
+          </div>
+
+          <!-- Subheading -->
+          <div
+            class="w-[900px] text-center font-Work_sans text-[21px] font-normal leading-[27.30px] text-[#898D9A]"
+          >
+            Stop juggling multiple systems. One platform handles scheduling,
+            records, and billing.
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="inline-flex h-[53px] w-[196px] items-center justify-center gap-[10px] rounded-[10px] bg-[#F73860] p-[18px] hover:bg-[#d42c50] transition-colors"
+        >
+          <span
+            class="text-center font-Work_sans text-[18px] font-semibold leading-[27px] text-white"
+          >
+            Book a FREE demo
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <img
+      class="h-[326px] w-[444px]"
+      src="https://placehold.co/444x326"
+      alt="Hero"
+    />
+  </div>
+
+  <div
+    class="mx-auto flex max-w-[1440px] items-center justify-between mr-[80px] ml-[80px] mt-[140px]"
+  >
+    <!-- Left Content -->
+    <div class="inline-flex w-[650px] flex-col items-start gap-8">
+      <!-- Header Section -->
+      <div class="flex w-full flex-col items-start gap-4">
+        <div
+          class="flex w-full flex-col justify-center font-Work_sans text-[23px] font-normal text-[#838795]"
+        >
+          WHAT YOU GET
+        </div>
+        <div
+          class="flex w-full flex-col justify-center font-Work_sans text-[32px] font-semibold leading-[52.50px] text-[#313A4A]"
+        >
+          How iBotika Smile transforms your practice
+        </div>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="flex w-full flex-col items-center gap-[42px]">
+        <!-- Row 1 -->
+        <div class="inline-flex w-full items-start gap-[42px]">
+          <!-- Feature 1 -->
+          <div
+            class="inline-flex flex-1 flex-col items-start gap-4 rounded-[10px] bg-[#E9F4FA] p-4"
+          >
+            <div class="inline-flex h-9 w-full items-center gap-[13px]">
+              <img
+                class="h-[18px] w-[18px]"
+                src="/src/assets/eef13a4d5cd76f78a1488f3bb719f6d0df6ca15c.png"
+              />
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[15px] font-bold text-[#575D6B]"
+              >
+                SAVE HOURS EVERY WEEK
+              </div>
+            </div>
+            <div
+              class="inline-flex w-full items-center justify-center gap-[10px]"
+            >
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[16px] font-normal leading-[23.13px] text-[#9FA3B0]"
+              >
+                Automate appointments, records, and billing. Save 10+ hours
+                weekly.
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="inline-flex flex-1 flex-col items-start gap-4 p-4">
+            <div class="inline-flex h-9 w-full items-center gap-[13px]">
+              <img
+                class="h-[18px] w-[18px]"
+                src="/src/assets/eef13a4d5cd76f78a1488f3bb719f6d0df6ca15c.png"
+              />
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[15px] font-bold text-[#585E6D]"
+              >
+                REDUCE DAILY STRESS <br />AND ERRORS
+              </div>
+            </div>
+            <div
+              class="inline-flex w-full items-center justify-center gap-[10px]"
+            >
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[17px] font-normal leading-[23.83px] text-[#A2A5B1]"
+              >
+                Everything in one place eliminates scattered systems and gives
+                you peace of mind.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="inline-flex w-full items-start gap-[42px]">
+          <!-- Feature 3 -->
+          <div
+            class="inline-flex h-[173px] flex-1 flex-col items-start gap-4 p-4"
+          >
+            <div class="inline-flex h-10 w-full items-center gap-[13px]">
+              <img
+                class="h-[18px] w-[18px]"
+                src="/src/assets/eef13a4d5cd76f78a1488f3bb719f6d0df6ca15c.png"
+              />
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[16px] font-bold leading-[20.30px] text-[#565D6D]"
+              >
+                DELIVER BETTER <br />PATIENT EXPERIENCES
+              </div>
+            </div>
+            <div
+              class="inline-flex w-full items-center justify-center gap-[10px]"
+            >
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[17px] font-normal leading-[23.19px] text-[#9DA1AE]"
+              >
+                Smooth patient journeys from booking to payment mean happier
+                patients.
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div
+            class="inline-flex h-[173px] flex-1 flex-col items-start gap-4 p-4"
+          >
+            <div class="inline-flex h-9 w-full items-center gap-[13px]">
+              <img
+                class="h-[18px] w-[18px]"
+                src="/src/assets/eef13a4d5cd76f78a1488f3bb719f6d0df6ca15c.png"
+              />
+              <div
+                class="flex flex-1 flex-col justify-center font-Work_sans text-[15px] font-bold leading-[20.28px] text-[#565D6B]"
+              >
+                GROW WITHOUT THE <br />GROWING PAINS
+              </div>
+            </div>
+            <div
+              class="flex w-full flex-col justify-center font-Work_sans text-[17px] font-normal leading-[23.1px] text-[#A0A2AE]"
+            >
+              Scale confidently from one clinic to multiple locations. Our
+              system grows with you without adding complexity.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div
+      class="inline-flex h-[549px] w-[630px] flex-col items-center justify-center gap-[10px]"
+    >
+      <img
+        class="flex-1 self-stretch rounded-[18px] bg-[#ECECEC]"
+        src="https://placehold.co/630x549"
+      />
+    </div>
+  </div>
+
+  <div
+    class="inline-flex w-full flex-col items-center justify-center gap-[30px] mt-[140px]"
+  >
+    <div class="flex flex-col items-center justify-start gap-4">
+      <div class="inline-flex items-start justify-start gap-0.5">
+        <StarRating rating={5} />
+      </div>
+      <div class="inline-flex items-start justify-start gap-0.5"></div>
+      <div class="flex w-[844px] flex-col items-center justify-start gap-5">
+        <div
+          class="w-full text-center font-Work_sans text-[32px] font-normal leading-[48px] text-[#313A4A]"
+        >
+          “Lorem Ipsum has been the industry's standard dummy text ever since
+          the 1500s, when an unknown printer took a galley of type and scrambled
+          it to make a type specimen book.”
+        </div>
+      </div>
+      <div class="inline-flex w-[844px] items-center justify-center gap-2">
+        <img
+          class="h-14 w-14 rounded-full object-cover"
+          src="/src/assets/f183f747e0898a751e35e8c79456083ac3e63419.png"
+          alt="Dr. Lorem"
+        />
+
+        <div class="flex items-center gap-3">
+          <div
+            class="font-font-Work_sans text-[20px] font-semibold text-[#0F1125]"
+          >
+            Dr. Lorem
+          </div>
+          <div
+            class="font-font-Work_sans text-[16px] font-medium text-[#717276]"
+          >
+            /
+          </div>
+          <div
+            class="font-font-Work_sans text-[16px] font-medium text-[#717276]"
+          >
+            Dental Clinic, 2026
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="inline-flex w-full flex-col items-center justify-center gap-[30px] mt-[140px]"
+  >
+    <FAQAccordion client:load />
+  </div>
+
+  <div
+    class="self-stretch inline-flex justify-between items-center mr-[80px] mt-[140px] ml-[80px]"
+  >
+    <div
+      class="w-full self-stretch pr-14 inline-flex flex-col justify-center items-start gap-10"
+    >
+      <div class="self-stretch flex flex-col justify-start items-start">
+        <div
+          class="self-stretch h-57 flex flex-col justify-start items-start gap-4"
+        >
+          <div
+            class="self-stretch justify-center text-slate-500 text-xl font-normal font-Work_sans"
+          >
+            LET'S GET STARTED
+          </div>
+          <div class="self-stretch h-28 justify-center">
+            <span
+              class="text-gray-700 text-5xl font-semibold font-Work_sans leading-[50px]"
+              >Your clinic could be running
+            </span><span
+              class="text-sky-600 text-5xl font-semibold font-Work_sans leading-[50px]"
+              >smoother tomorrow</span
+            ><span
+              class="text-gray-700 text-5xl font-semibold font-Work_sans leading-[50px]"
+              >.</span
+            >
+          </div>
+        </div>
+        <div class="self-stretch flex flex-col justify-start items-start gap-4">
+          <div
+            class="self-stretch justify-center text-slate-500 text-lg font-normal font-Work_sans"
+          >
+            See how iBotika Smile eliminates daily chaos and saves you hours
+            every week.
+          </div>
+        </div>
+      </div>
+      <div class="self-stretch flex flex-col justify-start items-start gap-4">
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="w-48 h-14 p-4 bg-rose-500 rounded-[10px] inline-flex justify-center items-center gap-2.5 hover:bg-rose-600 transition-colors"
+        >
+          <div
+            class="text-center justify-start text-white text-lg font-semibold font-Work_sans leading-7"
+          >
+            Book a FREE demo
+          </div>
+        </a>
+        <div
+          class="justify-start text-zinc-400 text-lg font-normal font-Work_sans leading-7"
+        >
+          Ready to transform your practice?
+        </div>
+      </div>
+    </div>
+    <img
+      class="flex-1 h-[472.46px] rounded-[10px]"
+      src="https://placehold.co/630x472"
+    />
+  </div>
+
+  <div
+    class="self-stretch h-80 relative mr-[80px] mt-[140px] ml-[80px] mb-[30px]"
+  >
+    <div
+      class="w-full left-0 top-0 absolute inline-flex flex-col justify-start items-end gap-7"
+    >
+      <div class="self-stretch inline-flex justify-start items-start gap-40">
+        <div class="w-96 inline-flex flex-col justify-start items-start gap-7">
+          <img
+            class="w-28 h-7"
+            src="/src/assets/245bb9b7ce4f98c29abc8ad1b13b1a03a146e577.png"
+          />
+          <div
+            class="self-stretch justify-start text-zinc-400 text-lg font-normal font-Work_sans leading-7"
+          >
+            Manage your entire practice in one platform and reclaim 10+ hours
+            per week
+          </div>
+        </div>
+        <div class="flex-1 h-60 relative">
+          <div
+            class="h-60 left-0 top-[-0.46px] right-20 absolute inline-flex justify-end items-center"
+          >
+            <div
+              class="w-[664px] self-stretch flex justify-between items-center"
+            >
+              <div
+                class="w-44 self-stretch inline-flex flex-col justify-start items-start gap-2"
+              >
+                <div
+                  class="self-stretch h-7 justify-center text-neutral-500 text-xl font-semibold font-Work_sans"
+                >
+                  Quick Links
+                </div>
+                <div
+                  class="self-stretch flex flex-col justify-start items-start gap-3"
+                >
+                  <a
+                    href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                    class="self-stretch h-4 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                  >
+                    Home
+                  </a>
+                  <a
+                    href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                    class="self-stretch h-4 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                  >
+                    Services
+                  </a>
+                  <a
+                    href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                    class="self-stretch h-4 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                  >
+                    About Us
+                  </a>
+                  <a
+                    href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                    class="self-stretch h-4 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                  >
+                    Pricing
+                  </a>
+                  <a
+                    href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                    class="self-stretch h-5 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                  >
+                    Contact
+                  </a>
+                </div>
+              </div>
+              <div
+                class="w-72 self-stretch inline-flex flex-col justify-start items-start gap-4"
+              >
+                <div
+                  class="self-stretch flex flex-col justify-start items-start gap-2"
+                >
+                  <div
+                    class="self-stretch h-7 justify-center text-neutral-500 text-xl font-semibold font-Work_sans"
+                  >
+                    Inquiries
+                  </div>
+                  <div
+                    class="self-stretch flex flex-col justify-start items-start gap-2"
+                  >
+                    <div
+                      class="self-stretch h-5 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                    >
+                      care@ibotika.com
+                    </div>
+                    <div
+                      class="self-stretch h-5 justify-center text-neutral-400 text-base font-normal font-Work_sans"
+                    >
+                      +63 9552743551
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="self-stretch flex-1 flex flex-col justify-start items-start gap-2"
+                >
+                  <div
+                    class="self-stretch h-6 justify-center text-zinc-500 text-xl font-semibold font-Work_sans"
+                  >
+                    Address
+                  </div>
+                  <div
+                    class="self-stretch h-20 justify-center text-neutral-400 text-base font-normal font-Work_sans leading-6"
+                  >
+                    Abaton Building, Rabago Subdivision, Villa Verde, Iligan
+                    City, Philippines, 9200
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="self-stretch h-0 outline outline-2 outline-offset-[-1px] outline-slate-900"
+      >
+      </div>
+      <div class="self-stretch inline-flex justify-between items-center">
+        <div
+          class="w-96 justify-start text-slate-900 text-sm font-normal font-Work_sans leading-5 tracking-tight"
+        >
+          © iBotika 2026 | Terms and conditions apply!
+        </div>
+        <div class="w-20 flex justify-end items-center gap-5">
+          <!-- Facebook -->
+          <a
+            href="https://facebook.com/yourpage"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="/src/assets/Facebook_Logo_Primary.png" class="w-8 h-8" />
+          </a>
+
+          <!-- Instagram -->
+          <a
+            href="https://instagram.com/yourpage"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/src/assets/Instagram_Glyph_Gradient.png"
+              class="w-8 h-8"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</MainLayout>
