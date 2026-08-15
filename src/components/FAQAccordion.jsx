@@ -46,27 +46,28 @@ export default function FAQAccordion() {
   };
 
   return (
-    <div className="self-stretch inline-flex flex-col justify-start items-center gap-8">
-      <div className="justify-center text-gray-700 text-4xl font-semibold font-Work_sans leading-[50px]">
+    <div className="self-stretch flex flex-col justify-start items-center gap-6 md:gap-8">
+      {/* Title */}
+      <div className="text-center text-gray-700 text-2xl md:text-3xl lg:text-4xl font-semibold font-Work_sans leading-[36px] md:leading-[44px] lg:leading-[50px] px-4">
         Frequently Asked Questions
       </div>
       
-      <div className="w-[875px] inline-flex flex-col justify-start items-start overflow-hidden space-y-4">
+      {/* FAQ Items Container */}
+      <div className="w-full max-w-[875px] lg:max-w-[1064px] flex flex-col justify-start items-start overflow-hidden space-y-3 md:space-y-4">
         {faqItems.map((item, index) => (
           <div 
             key={index}
-            className={`w-[1064px] p-5 inline-flex flex-col justify-start items-start gap-6 ${
+            className={`w-full p-4 md:p-5 flex flex-col justify-start items-start gap-4 md:gap-6 ${
               openIndex === index 
-                ? 'bg-gray-50 rounded-tl rounded-tr-2xl rounded-bl rounded-br-2xl shadow-[0px_5px_15px_0px_rgba(74,58,255,0.06)] border-l-[6px] border-blue-400' 
-                : 'bg-Colors-Neutrals-Neutral-200 rounded-tl rounded-tr-2xl rounded-bl rounded-br-2xl shadow-[0px_1px_4px_0px_rgba(25,33,61,0.06)] border-l-8 border-Colors-Neutrals-Neutral-300'
+                ? 'bg-gray-50 rounded-tl rounded-tr-2xl rounded-bl rounded-br-2xl shadow-[0px_5px_15px_0px_rgba(74,58,255,0.06)] border-l-[4px] md:border-l-[6px] border-blue-400' 
+                : 'bg-gray-100 rounded-tl rounded-tr-2xl rounded-bl rounded-br-2xl shadow-[0px_1px_4px_0px_rgba(25,33,61,0.06)] border-l-[6px] md:border-l-8 border-gray-300'
             }`}
           >
             {/* Clickable Question Header */}
-           <button
-              className="w-full flex justify-start items-center gap-2.5" // Changed to w-full and flex
+            <button
+              className="w-full flex justify-start items-center gap-2 md:gap-2.5"
               onClick={() => toggleAccordion(index)}
             >
-              {/* Remove the nested padding divs around SVG */}
               <svg 
                 width="20" 
                 height="20" 
@@ -85,19 +86,17 @@ export default function FAQAccordion() {
                 />
               </svg>
               
-              <span className={`hover:text-blue-500 text-left text-lg font-normal font-Work_sans leading-7 ${
-                openIndex === index ? 'text-gray-700' : 'text-gray-700'
-              }`}>
+              <span className="text-left text-base md:text-lg font-normal font-Work_sans leading-6 md:leading-7 text-gray-700 hover:text-blue-500 transition-colors">
                 {item.question}
               </span>
             </button>
 
             {/* Answer Section - only shows when open */}
             {openIndex === index && (
-              <div className="w-[761px] pl-11 inline-flex justify-center items-center gap-2.5">
-                <div className="flex-1 justify-start">
+              <div className="w-full pl-6 md:pl-8 lg:pl-11 flex justify-center items-center gap-2.5">
+                <div className="flex-1">
                   {item.answer.map((line, lineIndex) => (
-                    <span key={lineIndex} className="text-zinc-400 text-base font-normal font-work_sans leading-7 block">
+                    <span key={lineIndex} className="text-zinc-400 text-sm md:text-base font-normal font-Work_sans leading-6 md:leading-7 block">
                       {line}
                       {lineIndex < item.answer.length - 1 && <br />}
                     </span>
